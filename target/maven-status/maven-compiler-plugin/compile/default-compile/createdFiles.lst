@@ -1,0 +1,5 @@
+com\example\sales\StubSalesRepository.class
+com\example\sales\SalesRepository.class
+com\example\sales\SalesService.class
+com\example\sales\Sale.class
+com\example\sales\SalesStatistics.class

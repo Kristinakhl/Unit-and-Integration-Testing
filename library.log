@@ -1,0 +1,18 @@
+[2025-10-30 10:13:02] [INFO   ] Запуск приложения библиотеки 
+[2025-10-30 10:13:02] [INFO   ] Завершение работы приложения 
+окт. 30, 2025 10:19:08 AM LibraryApp main
+INFO: Старт приложения LibraryApp.
+окт. 30, 2025 10:20:12 AM LibraryApp runConsoleMenu
+INFO: Пользователь выбрал выход из программы.
+окт. 30, 2025 10:20:12 AM LibraryApp main
+INFO: Выход из main().
+окт. 30, 2025 10:31:42 AM LibraryApp main
+INFO: Старт приложения LibraryApp.
+окт. 30, 2025 10:32:08 AM LibraryApp addBookInteractive
+WARNING: Попытка добавить дубликат: Книга уже существует: "1984" (George Orwell)
+окт. 30, 2025 10:34:31 AM LibraryApp runConsoleMenu
+INFO: Пользователь выбрал выход из программы.
+окт. 30, 2025 10:34:31 AM LibraryApp main
+INFO: Выход из main().
+окт. 30, 2025 10:34:31 AM LibraryApp lambda$main$0
+INFO: Программа завершена. Логи сохранены (shutdown hook).
